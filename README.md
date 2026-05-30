@@ -18,7 +18,7 @@ A full-stack Role-Based Access Control (RBAC) Authentication System built using:
 - Axios
   
 ### API Testing
-POSTMAN
+- POSTMAN
 
 ## Features
 
